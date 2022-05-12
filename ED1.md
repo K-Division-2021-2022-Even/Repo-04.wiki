@@ -10,7 +10,7 @@ step1 1:Prepare a list of design objectives
 |05|Clock should be Durable|
 |06|Clock should be semi-automatic|
 
-Problem definition version 1.1:-Design a unique semi-automatic mechanical clock ,that should placed on table ,work 24/7 ,light weight and Durable.
+**Problem definition version 1.1**:-Design a unique semi-automatic mechanical clock ,that should placed on table ,work 24/7 ,light weight and Durable.
 
 # 1.1 Identify Constraints
 
