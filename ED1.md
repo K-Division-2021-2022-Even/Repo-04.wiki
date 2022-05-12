@@ -1,4 +1,4 @@
-1.1 Identify Client's objectives
+# 1.1 Identify Client's Objectives
 
 step1 1:Prepare a list of design objectives
 |SL.NO|Objectives|
@@ -12,7 +12,7 @@ step1 1:Prepare a list of design objectives
 
 **Problem definition version 1.1**:-Design a unique semi-automatic mechanical clock ,that should placed on table ,work 24/7 ,light weight and Durable.
 
-# 1.1 Identify Constraints
+# 1.2 Identify Constraints
 
 step 1:Prepare a list of design constraints
 |SL.NO| Constraints |
