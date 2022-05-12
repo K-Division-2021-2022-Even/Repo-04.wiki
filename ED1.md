@@ -17,7 +17,24 @@ step1 1:Prepare a list of design objectives
 step 1:Prepare a list of design constraints
 |SL.NO| Constraints |
 |----|-----|
-|01|Cost of the Clock should be within Rs-3000
+|01|Cost of the Clock should be within Rs-3000|
 |02|Clock should contain battery|
 |03|It should be delivery within 3 months|
 |04|Size of the clock should be 1ft*1ft*1ft|
+
+**
+
+# 1.3 Identify Functions
+
+step 1:Prepare a list of design functions
+|SL.NO| FUNCTIONS |
+|----|-----|
+|01|Clock should ring the bell after every 30 minutes| 
+|02|The clock should be analog|
+|03|The clock should display date only|
+|04|The clock should be display seconds|
+|05|The clock should look attractive|
+|06|The clock should provide option to set alarm|
+|07|The clock should provide option to set time|
+
+**
