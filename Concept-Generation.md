@@ -26,6 +26,7 @@
 # Morphological Chart
 
 |SL.NO|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|----|----|----|-----|-----|----|
 |01|Indicate power supply|||||
 |02|Display time|||||
 |03|Turn ON/OFF|||||
