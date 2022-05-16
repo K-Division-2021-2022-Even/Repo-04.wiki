@@ -17,4 +17,9 @@
 |13|   | Button to turn on/off clock |
 |14| Indication| Button to turn off the clock|
 |15|     | Indicate the clock status(on or off)|
-|16|   |Indicate the power supply|      
+|16|   |Indicate the power supply|   
+
+# Function Tree
+  
+![Screenshot (17)](https://user-images.githubusercontent.com/104922885/168652781-4cd70918-7d82-403f-83a7-fff4f384cfc4.png)
+ 
