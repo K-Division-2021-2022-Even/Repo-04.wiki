@@ -22,4 +22,17 @@
 # Function Tree
   
 ![Screenshot (17)](https://user-images.githubusercontent.com/104922885/168652781-4cd70918-7d82-403f-83a7-fff4f384cfc4.png)
- 
+
+# Morphological Chart
+
+|SL.NO|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|01|Indicate power supply|||||
+|02|Display time|||||
+|03|Turn ON/OFF|||||
+|04|Visibilty during night|||||
+|05|Grip for the base|||||
+|06|Place the clock|||||
+|07|Carry the clock|||||
+|08|Accept user input|||||
+|09|Set alarm|||||
+|10|Protect the mechanism|||||
