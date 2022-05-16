@@ -1,3 +1,5 @@
+# Establishing Functions
+
 |SL.No| Function from user perspective| Function from Designer|
 |-----|---------|-------|
 |01|Start the clock| Button to turn on the clock|
