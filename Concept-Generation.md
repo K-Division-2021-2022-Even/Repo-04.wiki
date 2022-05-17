@@ -3,22 +3,19 @@
 |SL.No| Function from user perspective| Function from Designer|
 |-----|---------|-------|
 |01|Start the clock| Button to turn on the clock|
-|02|   | Display time|
-|03|   |  |
-|04|    | Revolution of hands|
-|05|    | Visible during night |
-|06|    | Protect the Mechanism|
-||    | |
-|08|Place clock| Grip for the base of the clock|
-|09|      |Base to place the clock on the table|
-|10|     |Provision to carry the clock|
-|11| Set time | Accept user input time|
-|12| Set alarm| Accept user input time for alarm|
-|13|   | Button to turn on/off clock |
-|14| Indication| Button to turn off the clock|
-|15|     | Indicate the clock status(on or off)|
-|16|   |Indicate the power supply|   
-|17|   |Make a sound after an hour|
+|02|    | Revolution of hands|
+|03|    | Visible during night |
+|04|    | Protect the Mechanism|
+|05|Place clock| Grip for the base of the clock|
+|06|      |Base to place the clock on the table|
+|07|     |Provision to carry the clock|
+|08| Set time | Accept user input time|
+|09| Set alarm| Accept user input time for alarm|
+|10|   | Button to turn on/off clock |
+|11| Indication| Button to turn off the clock|
+|12|     | Indicate the clock status(on or off)|
+|13|   |Indicate the power supply|   
+|14|   |Make a sound after an hour|
 
 # Function Tree
   
