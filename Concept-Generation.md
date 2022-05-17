@@ -3,7 +3,7 @@
 |SL.No| Function from user perspective| Function from Designer|
 |-----|---------|-------|
 |01|Start the clock| Button to turn on the clock|
-|02|    | Revolution of hands|
+|02|    | Revolution of hour/minute/second hands|
 |03|    | Visible during night |
 |04|    |Visible bigger numbers|
 |05|    | Protect the Mechanism|
