@@ -5,17 +5,18 @@
 |01|Start the clock| Button to turn on the clock|
 |02|    | Revolution of hands|
 |03|    | Visible during night |
-|04|    | Protect the Mechanism|
-|05|Place clock| Grip for the base of the clock|
-|06|      |Base to place the clock on the table|
-|07|     |Provision to carry the clock|
-|08| Set time | Accept user input time|
-|09| Set alarm| Accept user input time for alarm|
-|10|   | Button to turn on/off clock |
-|11| Indication| Button to turn off the clock|
-|12|     | Indicate the clock status(on or off)|
-|13|   |Indicate the power supply|   
-|14|   |Make a sound after an hour|
+
+|05|    | Protect the Mechanism|
+|06|Place clock| Grip for the base of the clock|
+|07|      |Base to place the clock on the table|
+|08|     |Provision to carry the clock|
+|09| Set time | Accept user input time|
+|10| Set alarm| Accept user input time for alarm|
+|11|   | Button to turn on/off clock |
+|12| Indication| Button to turn off the clock|
+|13|     | Indicate the clock status(on or off)|
+|14|   |Indicate the power supply|   
+|15|   |Make a sound after an hour|
 
 # Function Tree
   
