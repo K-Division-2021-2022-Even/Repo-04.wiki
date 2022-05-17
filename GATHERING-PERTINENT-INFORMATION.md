@@ -5,6 +5,6 @@
 |03| Plot clock | Youtube, Thingiverse | Lasercutter,one Arduino uno,three RC-Servos mini(Tower pro 9g),one whiteboard dry eraser marker,screws,nuts,
 washers M3 ,steel Tap for cutting M3 | It is driven by three servos and one arduino uno.The arm holding the marker pen is attached to the servos by M3 screw. Change of the angle of servos will lead to movement of the arms. In this way we can control the trajectory of the pen and make the plot clock to write down different numbers | https://youtu.be/V1SwcQCX_kI, http://www.thingiverse.com/thing:248009  |
 
-|04|    |   |   |   |   |
+|04|led moving clock using controller    | youtube  | arduino,ATmega,Battery,servo |   |   |
   
 
