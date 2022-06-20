@@ -14,12 +14,12 @@
 | 3.|Steeper Motor| ----- | 10000 rpm | 1 | ----- |
 | 4.|Servo motor|-----| 100rpm| 1 | ----- |
 | 5.||------| -----| 1 | ----- |
-| 6.|Reservoir| Foam sheet | 20**20**30 | 1 |Cutting and bending |
-|7.|||35 * 30 * 5|2|
-|8.|||40 * 30 * 5|1|
-|9.|||15 * 30 * 5|2|
-|10.|||30 * 20 * 5|2|
-|11.|||30 * 15 * 5|2|
+| 6.|Reservoir| Foam sheet | 20*20*30 | 1 |Cutting and bending |
+|7.|MINUTE HAND|FOAM SHEET|20*20*20*1|1|
+|8.|||19*19*19*1|1|
+|9.|HOUR HAND|FOAM SHEET|R=10,t=4|1|
+|10.|||R=10,t=0.5|1|
+|11.|BASE UNIT|FOAM SHEET|26*1*15|1|
 |12.|||20 * 35 * 5|2|
 |13.|male to male wire|||20|
 |14.|Single strand wire|||20|
