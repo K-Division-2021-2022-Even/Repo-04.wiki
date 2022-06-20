@@ -20,7 +20,7 @@
 |9.|HOUR HAND|FOAM SHEET|R=10,t=4|1|
 |10.|||R=10,t=0.5|1|
 |11.|BASE UNIT|FOAM SHEET|26*1*15|1|
-|12.|||20 * 35 * 5|2|
+|12.||||2|
 |13.|male to male wire|||20|
 |14.|Single strand wire|||20|
 |15.|female to female wire|||10|
