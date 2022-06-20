@@ -1,6 +1,8 @@
 # 6.1 3D MODELING
 
 # 6.2 CIRCUIT DIAGRAM
+ 
+![Screenshot (10)](https://user-images.githubusercontent.com/105001147/174624302-d6c89197-8c21-408a-98d4-d084967db24a.png)
 
 # 6.3 FLOW CHART
 
