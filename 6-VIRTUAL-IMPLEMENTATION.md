@@ -1,9 +1,10 @@
 # 6.1 3D MODELING
-![Screenshot (17)](https://user-images.githubusercontent.com/104922885/174866431-bce7beee-229c-41df-b7b4-e42ea5a08753.png)
-![Screenshot (29)](https://user-images.githubusercontent.com/104922885/174866507-98d7fbd6-eaf5-40f4-925b-201381afd256.png)
-![Screenshot (29)](https://user-images.githubusercontent.com/104922885/174866539-8ac0aad4-4f58-471e-96d8-4e3b1887f63a.png)
-![Screenshot (30)](https://user-images.githubusercontent.com/104922885/174866577-ba8c6293-eda3-4121-98cd-9ba80a304e9a.png)
-![Screenshot (16)](https://user-images.githubusercontent.com/104922885/174866608-57953d64-c74f-4a6a-9d48-a6735d1bf616.png)
+![explo2](https://user-images.githubusercontent.com/104922885/174867471-d29b391a-c6e3-46af-ac92-aff7db635f38.png)
+![explo3](https://user-images.githubusercontent.com/104922885/174867506-86729fee-ae3d-425b-aa86-6311510c2574.png)
+![explo3](https://user-images.githubusercontent.com/104922885/174867541-0169f26e-58b9-4a2b-b057-d7a83a6e3dc6.png)
+![explo5](https://user-images.githubusercontent.com/104922885/174867585-be91bb86-c14b-422e-8a9d-de4bc5fc56bd.png)
+![explo1](https://user-images.githubusercontent.com/104922885/174867669-0ea7b9af-c30e-49c9-953a-900942dfc9a3.png)
+
 
 # 6.2 CIRCUIT DIAGRAM
  
