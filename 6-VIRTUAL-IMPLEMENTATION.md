@@ -5,18 +5,19 @@
 ![Screenshot (10)](https://user-images.githubusercontent.com/105001147/174624302-d6c89197-8c21-408a-98d4-d084967db24a.png)
 
 # 6.3 FLOW CHART
+![Screenshot (12)](https://user-images.githubusercontent.com/105001147/174864595-f6629a34-5984-40ea-ba09-242f3dd6517c.png)
 
 # 6.4 BILL OF MATERIAL
 |SLNO.| Part Name| Material with which the part is made up of |Description about part | Quantity required| Fabrication Process if needed |
 |-----|----------|--------------------------------------------|-----------------------|------------------|-------------------------------| 
-| 1.| Micro controller| Arduino nano | AT2560 | 1 |-----|
+| 1.| Micro controller| Arduino MEGA | AT2560 | 1 |-----|
 | 2.|||  | | |
 | 3.|Steeper Motor| ----- | 100 rpm | 1 | ----- |
-| 4.|Servo motor|-----| 100rpm| 1 | ----- |
+| 4.|Servo motor|-----| 60rpm| 1 | ----- |
 | 5.||------| -----| 1 | ----- |
 | 6.||  |  | 1 | |
 |7.|MINUTE HAND|FOAM SHEET|20* 20* 20* 1|1|
-|8.|||19* 19* 19* 1|1|
+|8.|||18* 18* 18* 1|1|
 |9.|HOUR HAND|FOAM SHEET|R=10,t=4|1|
 |10.|||R=10,t=0.5|1|
 |11.|BASE UNIT|FOAM SHEET|26* 1* 15|1|
