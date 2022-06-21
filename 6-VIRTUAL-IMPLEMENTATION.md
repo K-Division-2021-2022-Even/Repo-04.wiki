@@ -1,4 +1,9 @@
 # 6.1 3D MODELING
+![Screenshot (17)](https://user-images.githubusercontent.com/104922885/174866431-bce7beee-229c-41df-b7b4-e42ea5a08753.png)
+![Screenshot (29)](https://user-images.githubusercontent.com/104922885/174866507-98d7fbd6-eaf5-40f4-925b-201381afd256.png)
+![Screenshot (29)](https://user-images.githubusercontent.com/104922885/174866539-8ac0aad4-4f58-471e-96d8-4e3b1887f63a.png)
+![Screenshot (30)](https://user-images.githubusercontent.com/104922885/174866577-ba8c6293-eda3-4121-98cd-9ba80a304e9a.png)
+![Screenshot (16)](https://user-images.githubusercontent.com/104922885/174866608-57953d64-c74f-4a6a-9d48-a6735d1bf616.png)
 
 # 6.2 CIRCUIT DIAGRAM
  
