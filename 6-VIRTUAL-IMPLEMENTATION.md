@@ -15,19 +15,17 @@
 ![Screenshot (12)](https://user-images.githubusercontent.com/105001147/174864595-f6629a34-5984-40ea-ba09-242f3dd6517c.png)
 
 # 6.4 BILL OF MATERIAL
-|SLNO.| Part Name| Material with which the part is made up of |Description about part | Quantity required| Fabrication Process if needed |
-|-----|----------|--------------------------------------------|-----------------------|------------------|-------------------------------| 
-| 1.| Micro controller| Arduino MEGA | AT2560 | 1 |-----|
-| 2.|||  | | |
-| 3.|Steeper Motor| ----- | 100 rpm | 1 | ----- |
-| 4.|Servo motor|-----| 60rpm| 1 | ----- |
-| 5.||------| -----| 1 | ----- |
-| 6.||  |  | 1 | |
-|7.|MINUTE HAND|FOAM SHEET|20* 20* 20* 1|1|
-|8.|||18* 18* 18* 1|1|
-|9.|HOUR HAND|FOAM SHEET|R=10,t=4|1|
-|10.|||R=10,t=0.5|1|
-|11.|BASE UNIT|FOAM SHEET|26* 1* 15|1|
-|12.|male to male wire|||20|
-|13.|Single strand wire|||20|
-|14.|female to female wire|||10|
+|SLNO.| Part Name| Material with which the part is made up of |Description about part | Quantity required| 
+|-----|----------|--------------------------------------------|-----------------------|------------------|
+| 1.| Micro controller| Arduino MEGA | AT2560 | 1 |
+| 2.|Steeper Motor| ----- | 100 rpm | 1 | 
+| 3.|Servo motor|-----| 60rpm| 1 | 
+|4.|MINUTE HAND|FOAM SHEET|20* 20* 20* 1|1|
+|  |            |         |18* 18* 18* 1|1|
+|5.|||18* 18* 18* 1|1|
+|6.|HOUR HAND|FOAM SHEET|R=10,t=4|1|
+||||R=10,t=0.5|1|
+|7.|BASE UNIT|FOAM SHEET|26* 1* 15|1|
+|8.|male to male wire|||20|
+|9.|Single strand wire|||20|
+|10.|female to female wire|||10|
