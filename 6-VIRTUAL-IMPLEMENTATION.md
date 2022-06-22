@@ -8,6 +8,8 @@
 
 # 6.2 CIRCUIT DIAGRAM
  
+![Screenshot (20)](https://user-images.githubusercontent.com/105001147/175005790-1f3b6c64-38de-4609-a06e-7518212bab63.png)
+
 ![Screenshot (14)](https://user-images.githubusercontent.com/105001147/174998640-a7b626be-d46a-42f1-becf-c1076e54b3db.png)
 ![Screenshot (33)](https://user-images.githubusercontent.com/104922885/174998775-67f3d882-bd26-4a69-b6b8-025211393ebf.png)
 ![Screenshot (18)](https://user-images.githubusercontent.com/105001147/175005412-0766455a-21e4-4e01-8a30-e8f3bea4f7c0.png)
