@@ -10,7 +10,7 @@
  
 ![Screenshot (14)](https://user-images.githubusercontent.com/105001147/174998640-a7b626be-d46a-42f1-becf-c1076e54b3db.png)
 ![Screenshot (33)](https://user-images.githubusercontent.com/104922885/174998775-67f3d882-bd26-4a69-b6b8-025211393ebf.png)
-![Screenshot (10)](https://user-images.githubusercontent.com/105001147/174624302-d6c89197-8c21-408a-98d4-d084967db24a.png)
+![Screenshot (18)](https://user-images.githubusercontent.com/105001147/175005412-0766455a-21e4-4e01-8a30-e8f3bea4f7c0.png)
 
 # 6.3 FLOW CHART
 ![Screenshot (16)](https://user-images.githubusercontent.com/105001147/175004807-f6443e0b-4a45-47dd-969b-f4fc9397a53d.png)
