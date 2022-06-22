@@ -20,10 +20,10 @@
 | 1.| Micro controller| Arduino MEGA | AT2560 | 1 |
 | 2.|Steeper Motor| ----- | 100 rpm | 1 | 
 | 3.|Servo motor|-----| 60rpm| 1 | 
-|4.|MINUTE HAND|FOAM SHEET|20* 20* 20* 1|1|
+|4.|MINUTE subsystem|FOAM SHEET|20* 20* 20* 1|1|
 |  |            |         |18* 18* 18* 1|1|
 |5.|||18* 18* 18* 1|1|
-|6.|HOUR HAND|FOAM SHEET|R=10,t=4|1|
+|6.|HOUR subsystem|FOAM SHEET|R=10,t=4|1|
 ||||R=10,t=0.5|1|
 |7.|BASE UNIT|FOAM SHEET|26* 1* 15|1|
 |8.|male to male wire|||20|
