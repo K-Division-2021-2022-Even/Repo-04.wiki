@@ -28,3 +28,5 @@
 |9.|Single strand wire|||20|
 |10.|Female to Female wire|||10|
 |11.|Male to Female wire| | |20|
+|12.|Breadboard|||1|
+|13.|Motor driver|||1|
