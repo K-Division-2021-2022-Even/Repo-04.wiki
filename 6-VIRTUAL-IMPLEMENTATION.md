@@ -8,6 +8,8 @@
 
 # 6.2 CIRCUIT DIAGRAM
  
+![Screenshot (14)](https://user-images.githubusercontent.com/105001147/174998640-a7b626be-d46a-42f1-becf-c1076e54b3db.png)
+
 ![Screenshot (10)](https://user-images.githubusercontent.com/105001147/174624302-d6c89197-8c21-408a-98d4-d084967db24a.png)
 
 # 6.3 FLOW CHART
