@@ -13,7 +13,8 @@
 ![Screenshot (10)](https://user-images.githubusercontent.com/105001147/174624302-d6c89197-8c21-408a-98d4-d084967db24a.png)
 
 # 6.3 FLOW CHART
-![Screenshot (12)](https://user-images.githubusercontent.com/105001147/174864595-f6629a34-5984-40ea-ba09-242f3dd6517c.png)
+![Screenshot (16)](https://user-images.githubusercontent.com/105001147/175004807-f6443e0b-4a45-47dd-969b-f4fc9397a53d.png)
+
 
 # 6.4 BILL OF MATERIAL
 |SLNO.| Part Name| Material with which the part is made up of |Description about part | Quantity required| 
