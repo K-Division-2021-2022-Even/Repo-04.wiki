@@ -18,7 +18,7 @@
 |SLNO.| Part Name| Material with which the part is made up of |Description about part | Quantity required| 
 |-----|----------|--------------------------------------------|-----------------------|------------------|
 | 1.| Micro controller| Arduino MEGA | AT2560 | 1 |
-| 2.|Steeper Motor| ----- | 100 rpm | 1 | 
+| 2.|Stepper Motor| ----- | 100 rpm | 1 | 
 | 3.|Servo motor|-----| 60rpm| 1 | 
 |4.|MINUTE subsystem|FOAM SHEET|20* 20* 20* 1|1|
 |  |            |         |18* 18* 18* 1|1|
