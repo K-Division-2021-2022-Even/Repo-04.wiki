@@ -20,13 +20,12 @@
 | 1.| Micro controller| Arduino MEGA | AT2560 | 1 |
 | 2.|Stepper Motor| ----- | 100 rpm | 1 | 
 | 3.|Servo motor|-----| 60rpm| 1 | 
-|4.|MINUTE subsystem|FOAM SHEET|20* 20* 20* 1|1|
-|  |            |         |18* 18* 18* 1|1|
+|4.|Minute Subsystem|Foam Sheet|20* 20* 20* 1|1|
 |5.|||18* 18* 18* 1|1|
-|6.|HOUR subsystem|FOAM SHEET|R=10,t=4|1|
+|6.|Hour Subsystem|Foam Sheet|R=10,t=4|1|
 ||||R=10,t=0.5|1|
-|7.|BASE UNIT|FOAM SHEET|26* 1* 15|1|
-|8.|male to male wire|||20|
+|7.|Base|Foam Sheet|26* 1* 15|1|
+|8.|Male to Male wire|||20|
 |9.|Single strand wire|||20|
-|10.|female to female wire|||10|
-|11.|male to female wire| | |20|
+|10.|Female to Female wire|||10|
+|11.|Male to Female wire| | |20|
