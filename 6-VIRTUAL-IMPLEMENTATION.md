@@ -35,3 +35,5 @@
 |11.|Male to Female wire| | |20|
 |12.|Breadboard|||1|
 |13.|Motor driver|||1|
+# 6.5 MOTOR CALCULATION
+![image](https://user-images.githubusercontent.com/105001147/175924110-3029febd-71fa-4bb7-b4a3-a3e600a5a38f.png)
