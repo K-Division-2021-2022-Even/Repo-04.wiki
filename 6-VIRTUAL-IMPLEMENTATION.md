@@ -15,7 +15,8 @@
 ![Screenshot (18)](https://user-images.githubusercontent.com/105001147/175005412-0766455a-21e4-4e01-8a30-e8f3bea4f7c0.png)
 
 # 6.3 FLOW CHART
-![Screenshot (16)](https://user-images.githubusercontent.com/105001147/175004807-f6443e0b-4a45-47dd-969b-f4fc9397a53d.png)
+![Screenshot (23)](https://user-images.githubusercontent.com/105001147/176817504-ef33792a-bf9a-4a40-9a48-36ea01e7d2b0.png)
+
 
 
 # 6.4 BILL OF MATERIAL
